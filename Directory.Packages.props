@@ -7,7 +7,7 @@
         <!-- Test -->
         <PackageVersion Include="Alba" Version="8.5.3" />
         <!-- Aspire -->
-        <PackageVersion Include="Aspire.Hosting.AppHost" Version="13.4.6" />
+        <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.0" />
         <!-- Aspire (preview — Keycloak hosting has no stable 13.4.x; see ADR 0010) -->
         <PackageVersion Include="Aspire.Hosting.Keycloak" Version="13.4.6-preview.1.26319.6" />
         <!-- Aspire-->
@@ -53,7 +53,7 @@
             Version="10.0.12"
         />
         <!-- Worker -->
-        <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
+        <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
         <!-- Security pin: forces transitive Microsoft.OpenApi off vulnerable 2.0.0
        (GHSA-v5pm-xwqc-g5wc). Stay on 2.x — 3.x breaks .NET 10 built-in OpenAPI. -->
         <PackageVersion Include="Microsoft.OpenApi" Version="2.7.5" />
@@ -72,9 +72,9 @@
         <!-- Test -->
         <PackageVersion Include="NSubstitute" Version="6.0.0" />
         <!-- Aspire -->
-        <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.17.0" />
+        <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.18.0" />
         <!-- Aspire -->
-        <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.17.0" />
+        <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.18.0" />
         <!-- Aspire -->
         <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.17.0" />
         <!-- Aspire -->
